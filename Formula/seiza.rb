@@ -1,8 +1,8 @@
 class Seiza < Formula
   desc "Astronomical plate solver, star detection, and catalog tools"
   homepage "https://github.com/theatrus/seiza"
-  url "https://github.com/theatrus/seiza/archive/refs/tags/v0.60.0.tar.gz"
-  sha256 "74548d5a5a24944fd621373407c28acf4c3b06f0c54ee2816b602d9eb44b8ddb"
+  url "https://github.com/theatrus/seiza/archive/refs/tags/v0.61.0.tar.gz"
+  sha256 "b52d35489df1926a5346e2d3ccc3af9ead7657ff81469d3c5522f7c859a7d829"
   license "Apache-2.0"
   head "https://github.com/theatrus/seiza.git", branch: "main"
 
