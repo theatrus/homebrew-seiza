@@ -1,6 +1,6 @@
 cask "seiza-mac" do
-  version "0.10.2"
-  sha256 "c6047b656d2394c2ff68b2c1cbcbced83f632ae8f80ea41050d7e3a67ab55641"
+  version "0.10.3"
+  sha256 "e9b4bbb0c4a37d23c1108ddf420dc20d13ece5f7a0831db40a9fec6f85f40e15"
 
   url "https://github.com/theatrus/seiza-mac/releases/download/v#{version}/Seiza-#{version}-universal.dmg"
   name "Seiza for Mac"
